@@ -1,21 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Discogs</title>
 
-    <link rel="stylesheet" href="style2.css">
-
-    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
 </head>
 
 <body>
-
-    <!-- Header -->
+    <script src="script.js"></script>
     <div class="header">
 
         <div class="header-left">
@@ -26,15 +22,15 @@
                 <span></span>
             </button>
 
-            <img src="logo.svg" alt="Discogs Logo" width="65">
+            <img src="images/logo.svg" alt="Discogs Logo" width="65">
 
         </div>
 
         <nav class="main-navigation">
-            <a href="#">Explore</a>
-            <a href="#">Shop</a>
-            <a href="#">Sell</a>
-            <a href="#">Community</a>
+            <a href="explore.html">Explore</a>
+            <a href="shop.html">Shop</a>
+            <a href="sell.html">Sell</a>
+            <a href="community.html">Community</a>
         </nav>
 
         <div class="header-right">
@@ -45,16 +41,212 @@
             </div>
 
             <a href="#" class="profile-icon">
-                <img src="assets/svgs/profile.svg" alt="Profile">
+                <img src="images/profile.svg" alt="Profile">
             </a>
 
             <a href="#" class="cart-icon">
-                <img src="assets/svgs/cart.svg" alt="Shopping Cart">
+                <img src="images/cart.svg" alt="Shopping Cart">
             </a>
 
         </div>
 
     </div>
+
+<div class="menu" id="menu"></div>
+
+<aside class="side-menu" id="side-menu">
+
+    <div class="menu-header">
+
+        <img src="images/logo.svg" alt="Discogs Logo">
+
+        <button class="close-menu" id="close-menu">&times;</button>
+
+    </div>
+
+    <div class="menu-links">
+
+        <details open>
+            <summary>Explore</summary>
+
+            <div class="submenu">
+                <a href="explore.html">Explore All</a>
+                <a href="explore.html">Advanced Search</a>
+                <a href="explore.html">Most Collected</a>
+                <a href="explore.html">Submit a Release</a>
+                <a href="explore.html">Submission Guidelines</a>
+            </div>
+        </details>
+
+        <details>
+            <summary>Shop</summary>
+
+            <div class="submenu">
+                <a href="shop.html">Shop my ways</a>
+                <a href="shop.html">Vinyl</a>
+                <a href="shop.html">CD</a>
+                <a href="shop.html">Cassette</a>
+                <a href="shop.html">All Formats</a>
+            </div>
+        </details>
+
+        <details>
+            <summary>Sell Music</summary>
+
+            <div class="submenu">
+                <a href="sell.html">List Item For Sale</a>
+                <a href="sell.html">Start selling</a>
+                <a href="sell.html">How to grade</a>
+                <a href="sell.html">How to Price</a>
+                <a href="sell.html">How to Price</a>
+                <a href="sell.html">How to Pack & Ship</a>
+                <a href="sell.html">Most Seller Resources</a>
+                <a href="sell.html">Seller News & Updates</a>
+
+
+
+
+
+            </div>
+        </details>
+
+        <details>
+            <summary>Community</summary>
+
+            <div class="submenu">
+                <a href="community.html">Forum</a>
+                <a href="community.html">Groups</a>
+                <a href="community.html">List Explorer</a>
+                <a href="community.html">Discography Contributors</a>
+                <a href="community.html">Monthly leaderboard</a>
+                <a href="community.html">Comunnity Guidlines</a>
+
+
+            </div>
+        </details>
+
+    </div>
+
+</aside>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Discover Your Music</h1>
+
+        <p>
+            Discover new music, explore your favorite artists, and connect with a community of music lovers.
+        </p>
+
+        <a href="#">Read More→</a>
+
+    </div>
+
+</section>
+
+
+<section class="best-selling">
+
+    <h2>Best Selling Vinyl & CD</h2>
+
+    <div class="album-container">
+
+        <div class="album-card">
+
+            <img src="images/Phoebe_Bridgers_Punisher_(2020).png" alt="Punisher Album">
+
+            <div class="album-info">
+
+                <div class="album-title">
+                    <h3>Punisher</h3>
+                    <span>2020</span>
+                </div>
+
+                <p>Phoebe Bridgers</p>
+
+                <small>Indie rock, indie folk, emo-folk</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="album-card">
+
+            <img src="images/Tinashe_-_Popstar.png" alt="PopStar Album">
+
+            <div class="album-info">
+
+                <div class="album-title">
+                    <h3>PopStar</h3>
+                    <span>2026</span>
+                </div>
+
+                <p>Tinashe</p>
+
+                <small>Pop, R&B, Electronic, Dance/Club</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="album-card">
+
+            <img src="images/abbeyroad.jpeg" alt="Abbey Road Album">
+
+            <div class="album-info">
+
+                <div class="album-title">
+                    <h3>Abbey Road</h3>
+                    <span>1969</span>
+                </div>
+
+                <p>The Beatles</p>
+
+                <small>Pop Rock, Blues Rock, Hard Rock, Progressive Rock</small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</section>
+
+<!--community thumbnail-->
+<section class="community-banner">
+
+    <div class="community-image">
+        <img src="images/community.jpg" alt="Music community gathering">
+    </div>
+
+    <div class="community-text">
+
+        <h2>Join The Community</h2>
+
+        <p>
+            Bridging together music lovers.
+        </p>
+
+        <a href="#">Explore Communities →</a>
+
+    </div>
+
+</section>
+
+
+
+
 
 
 
@@ -100,7 +292,7 @@
             </div>
 
             <div class="app-image">
-                <img src="assets/svgs/images/footer/phone-hands.v2.png" alt="Discogs app on a phone">
+                <img src="images/phone-hands.v2.png" alt="Discogs app on a phone">
             </div>
 
         </div>
@@ -132,12 +324,12 @@
 
                 <h4>Community</h4>
 
-                <a href="#">Community Guidelines</a>
-                <a href="#">Community Advisory</a>
-                <a href="#">Contributor List</a>
-                <a href="#">Add Release</a>
-                <a href="#">Developer API</a>
-                <a href="#">Help Translate</a>
+                <a href="community.html">Community Guidelines</a>
+                <a href="community.html">Community Advisory</a>
+                <a href="community.html">Contributor List</a>
+                <a href="community.html">Add Release</a>
+                <a href="community.html">Developer API</a>
+                <a href="community.html">Help Translate</a>
 
             </div>
 
@@ -208,6 +400,8 @@
         </div>
 
 
+
+
         <div class="footer-bottom">
 
             <div class="legal-links">
@@ -247,5 +441,6 @@
     </footer>
 
 </body>
+
 
 </html>
