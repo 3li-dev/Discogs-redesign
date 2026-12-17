@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 209.33 216.9">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #000;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 1.8px;
+      }
+
+      .cls-2 {
+        font-family: Helvetica-Bold, Helvetica;
+        font-size: 12px;
+        font-weight: 700;
+      }
+    </style>
+  </defs>
+  <g id="Layer_36" data-name="Layer 36">
+    <g>
+      <path class="cls-1" d="M30.04,3.25c-3.06-3.1-8.06-3.13-11.16-.07-.02.02-.05.05-.07.07l-2.12,2.12-2.12-2.12C11.46.15,6.43.15,3.33,3.25.23,6.35.23,11.37,3.33,14.47l1.97,1.97"/>
+      <path class="cls-1" d="M5.3,16.45l9.26,9.26c1.34,1.01,3.24.73,4.25-.61.81-1.08.81-2.56,0-3.64l-3.19-3.19"/>
+      <path class="cls-1" d="M10.61,12.65l8.65,8.65c1.13,1.13,2.97,1.13,4.1,0,1.13-1.13,1.13-2.97,0-4.1h0l-6.22-6.22"/>
+      <path class="cls-1" d="M17.14,10.98l5.77,5.77c1.13,1.13,2.97,1.13,4.1,0,1.13-1.13,1.13-2.97,0-4.1l-6.83-6.83"/>
+    </g>
+    <text class="cls-2" transform="translate(50.6 15.88)"><tspan x="0" y="0">Respect other members</tspan></text>
+    <text class="cls-2" transform="translate(50.6 76.65)"><tspan x="0" y="0">Protect Everyone’s privacy</tspan></text>
+    <g>
+      <path class="cls-1" d="M15.52,90.59s12.97-6.48,12.97-17.83v-9.72l-12.97-4.86-12.97,4.86v9.72c0,11.34,12.97,17.83,12.97,17.83Z"/>
+      <path class="cls-1" d="M10.66,74.38l3.24,3.24,6.48-6.48"/>
+    </g>
+    <g>
+      <circle class="cls-1" cx="15.52" cy="138.98" r="14.32"/>
+      <path class="cls-1" d="M21.09,135c-2.2-2.74-6.2-3.19-8.94-.99-2.74,2.2-3.19,6.2-.99,8.94,2.2,2.74,6.2,3.19,8.94.99.37-.29.7-.62.99-.99"/>
+    </g>
+    <text class="cls-2" transform="translate(50.6 141.25)"><tspan x="0" y="0">Respect creative ownership</tspan></text>
+    <g>
+      <path class="cls-1" d="M30.14,200.57c0,2.14-.5,4.26-1.46,6.17-2.34,4.68-7.12,7.63-12.35,7.64-2.14,0-4.26-.5-6.17-1.46l-9.26,3.09,3.09-9.26c-.97-1.91-1.47-4.03-1.46-6.17,0-5.23,2.96-10.01,7.64-12.35,1.91-.97,4.03-1.47,6.17-1.46h.81c7.01.4,12.6,5.99,13,13v.81Z"/>
+      <path class="cls-1" d="M15.52,194.88v6.5"/>
+      <path class="cls-1" d="M15.52,206.26h.02"/>
+    </g>
+    <text class="cls-2" transform="translate(50.6 203.65)"><tspan x="0" y="0">Respect creative ownership</tspan></text>
+  </g>
+</svg>

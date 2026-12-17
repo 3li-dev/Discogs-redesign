@@ -1,35 +1,41 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shop Viny Records,CDs, and More</title>
-    <link rel="stylesheet" href="style.css">
-    
-</head>
-<body>
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>Shop Vinyl Records, CDs, and More</title>
 
-  <!-- Header -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+  <script src="script.js"></script>
+
+    <!-- Header -->
     <div class="header">
 
         <div class="header-left">
 
-            <button class="menu-button">
+            <button class="menu-button" type="button">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
 
-            <img src="images/logo.svg" alt="Discogs Logo" width="65">
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.svg" alt="Discogs Logo" width="65">
+            </a>
 
         </div>
 
         <nav class="main-navigation">
-            <a href="#">Explore</a>
-            <a href="Shopmusic.html">Shop</a>
-            <a href="#">Sell</a>
-            <a href="#">Community</a>
+            <a href="explore.html">Explore</a>
+            <a href="shop.html">Shop</a>
+            <a href="sell.html">Sell</a>
+            <a href="community.html">Community</a>
         </nav>
 
         <div class="header-right">
@@ -40,349 +46,331 @@
             </div>
 
             <a href="#" class="profile-icon">
-                <img src="profile.svg" alt="Profile">
+                <img src="images/profile.svg" alt="Profile">
             </a>
 
             <a href="#" class="cart-icon">
-                <img src="cart.svg" alt="Shopping Cart">
+                <img src="images/cart.svg" alt="Shopping Cart">
             </a>
 
         </div>
 
     </div>
 
-    <div class=shoppage-heading><h2>
-        Shop Vinly Records,CDs, and More
-    </h2>
+
+    <!-- Side Menu -->
+    <div class="menu" id="menu"></div>
+
+    <aside class="side-menu" id="side-menu">
+
+        <div class="menu-header">
+            <img src="images/logo.svg" alt="Discogs Logo">
+            <button class="close-menu" id="close-menu">&times;</button>
+        </div>
+
+        <div class="menu-links">
+
+            <details open>
+                <summary>Explore</summary>
+                <div class="submenu">
+                    <a href="explore.html">Explore All</a>
+                    <a href="explore.html">Advanced Search</a>
+                    <a href="explore.html">Most Collected</a>
+                    <a href="explore.html">Submit a Release</a>
+                    <a href="explore.html">Submission Guidelines</a>
+                </div>
+            </details>
+
+            <details>
+                <summary>Shop</summary>
+                <div class="submenu">
+                    <a href="shop.html">Shop my ways</a>
+                    <a href="shop.html">Vinyl</a>
+                    <a href="shop.html">CD</a>
+                    <a href="shop.html">Cassette</a>
+                    <a href="shop.html">All Formats</a>
+                </div>
+            </details>
+
+            <details>
+                <summary>Sell Music</summary>
+                <div class="submenu">
+                    <a href="sell.html">List Item For Sale</a>
+                    <a href="sell.html">Start selling</a>
+                    <a href="sell.html">How to grade</a>
+                    <a href="sell.html">How to Price</a>
+                    <a href="sell.html">How to Pack & Ship</a>
+                    <a href="sell.html">Most Seller Resources</a>
+                    <a href="sell.html">Seller News & Updates</a>
+                </div>
+            </details>
+
+            <details>
+                <summary>Community</summary>
+                <div class="submenu">
+                    <a href="community.html">Forum</a>
+                    <a href="community.html">Groups</a>
+                    <a href="community.html">List Explorer</a>
+                    <a href="community.html">Discography Contributors</a>
+                    <a href="community.html">Monthly leaderboard</a>
+                    <a href="community.html">Community Guidelines</a>
+                </div>
+            </details>
+
+        </div>
+    </aside>
+
+
+    <!-- Shop Heading -->
+    <div class="shoppage-heading">
+        <h2>Shop Vinyl Records, CDs, and More</h2>
     </div>
- <div class="buttons">
-<button type="button" class="active" >All</button>
-<button type="button" >Vinyl</button>
-<button type="button" >CDs</button>
-<button type="button" >Other</button>
-</div>
+
+    <div class="buttons">
+        <button type="button" class="active">All</button>
+        <button type="button">Vinyl</button>
+        <button type="button">CDs</button>
+        <button type="button">Other</button>
     </div>
+
     <hr>
-<div class="main-container">
-<div class="filter-card">
-<details class="checkbox-dropdown" open>
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Medium</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="Medium">
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="vinyl">
-      <span>Vinyl</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="cd">
-      <span>CD</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="cassette">
-      <span>Cassette</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="boxset">
-      <span>Boxset</span>
-    </label>
-  </div>
-</details>
-
-<details class="checkbox-dropdown">
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Genre</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="Genre">
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="Rock">
-      <span>Rock</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="Hip hop">
-      <span>Hip hop</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="Jazz">
-      <span>Jazz</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="medium" value="Pop">
-      <span>Pop</span>
-    </label>
-  </div>
-</details>
-
-<details class="checkbox-dropdown">
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Price</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="price">
-    <label class="checkbox-item">
-      <input type="checkbox" name="price" value="$5 to $25">
-      <span>$5 to $25</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="price" value="$26 to $100">
-      <span>$26 to $100</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="price" value="$101 to $500">
-      <span>$101 to $500</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="price" value="$501 to $1000">
-      <span>$501 to $1000</span>
-    </label>
-  </div>
-</details>
-
-<details class="checkbox-dropdown">
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Condition</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="Condition">
-    <label class="checkbox-item">
-      <input type="checkbox" name="Condition" value="Mint">
-      <span>Mint</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Condition" value="Good">
-      <span>Good</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Condition" value="Very Good">
-      <span>Very Good</span>
-    </label>
-  </div>
-</details>
-
-<details class="checkbox-dropdown">
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Seller</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="Seller">
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Seller" value="justicker">
-      <span>Ali </span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Seller" value="RecordCityJP">
-      <span>Majid</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Seller" value="RecordCityJP">
-      <span>Mahmood</span>
-    </label>
-
-      <label class="checkbox-item">
-      <input type="checkbox" name="Seller" value="RecordCityJP">
-      <span>Mohammed</span>
-    </label>
-  </div>
-</details>
-
-<details class="checkbox-dropdown">
-  <summary class="dropdown-header">
-    <span class="dropdown-title">Year</span>
-    <span class="chevron" aria-hidden="true"></span>
-  </summary>
-
-  <div class="dropdown-options" role="group" aria-label="Year">
-    <label class="checkbox-item">
-      <input type="checkbox" name="Year" value="2020s">
-      <span>2020s</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Year" value="2010s">
-      <span>2010s</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Year" value="2000s">
-      <span>2000s</span>
-    </label>
-
-    <label class="checkbox-item">
-      <input type="checkbox" name="Year" value="1990s">
-      <span>1990s</span>
-    </label>
-  </div>
-</details>
 
 
-  <div class="clear-filter">
-  <button type="button" class="clear-filters-btn" id="clearFiltersBtn">
-    Clear Filters <span>X</span>
-  </button>
-  </div>
+    <div class="main-container">
+
+      <!-- Filters -->
+<aside class="filter-sidebar">
+
+    <details open>
+        <summary>Medium</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="medium" value="vinyl"> Vinyl</label>
+            <label><input type="checkbox" name="medium" value="cd"> CD</label>
+            <label><input type="checkbox" name="medium" value="cassette"> Cassette</label>
+            <label><input type="checkbox" name="medium" value="boxset"> Boxset</label>
+        </div>
+    </details>
+
+    <details>
+        <summary>Genre</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="genre" value="rock"> Rock</label>
+            <label><input type="checkbox" name="genre" value="hip-hop"> Hip hop</label>
+            <label><input type="checkbox" name="genre" value="jazz"> Jazz</label>
+            <label><input type="checkbox" name="genre" value="pop"> Pop</label>
+        </div>
+    </details>
+
+    <details>
+        <summary>Price</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="price" value="5-25"> $5 to $25</label>
+            <label><input type="checkbox" name="price" value="26-100"> $26 to $100</label>
+            <label><input type="checkbox" name="price" value="101-500"> $101 to $500</label>
+            <label><input type="checkbox" name="price" value="501-1000"> $501 to $1000</label>
+        </div>
+    </details>
+
+    <details>
+        <summary>Condition</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="condition" value="mint"> Mint</label>
+            <label><input type="checkbox" name="condition" value="good"> Good</label>
+            <label><input type="checkbox" name="condition" value="very-good"> Very Good</label>
+        </div>
+    </details>
+
+    <details>
+        <summary>Seller</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="seller" value="ali"> Ali</label>
+            <label><input type="checkbox" name="seller" value="majid"> Majid</label>
+            <label><input type="checkbox" name="seller" value="mahmood"> Mahmood</label>
+            <label><input type="checkbox" name="seller" value="mohammed"> Mohammed</label>
+        </div>
+    </details>
+
+    <details>
+        <summary>Year</summary>
+
+        <div class="filter-options">
+            <label><input type="checkbox" name="year" value="2020s"> 2020s</label>
+            <label><input type="checkbox" name="year" value="2010s"> 2010s</label>
+            <label><input type="checkbox" name="year" value="2000s"> 2000s</label>
+            <label><input type="checkbox" name="year" value="1990s"> 1990s</label>
+        </div>
+    </details>
+
+    <div class="clear-filters">
+        <a href="#" id="clearFiltersBtn">Clear Filters</a>
+        <span>×</span>
+    </div>
+
+</aside>
+
+        <div class="right-section">
+
+            <div class="sort-dropdown">
+                <span>Sort by:</span>
+                <select>
+                    <option>Newest Listing</option>
+                    <option>Old Listing</option>
+                </select>
+            </div>
+
+            <main class="page-wrapper">
+
+                <div class="card-grid">
+
+                    <article class="record-card">
+                        <img src="images/Phoebe_Bridgers_Punisher_(2020).png" alt="Punisher album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Lost Weekend</h3>
+                            <p class="card-artist">Phoebe Bridgers</p>
+                            <p class="card-price">€53.78</p>
+                            <p class="card-shipping">+€8.25 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Lost Weekend to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
 
-
-</div>
-
-
-
-<div class="right-section">
-
-
-  <div class="sort-dropdown">
- <span>Sort by:</span>
-  <select type="dropdown">
-    <option> Newest Listing</option>
-    <option> Old Listing</option>
-
-  </select>
-  </div>
-
-<main class="page-wrapper">
-  <section class="card-grid">
+                    <article class="record-card">
+                        <img src="images/Weezer_-_Blue_Album.png" alt="Weezer album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Weezer</h3>
+                            <p class="card-artist">Weezer</p>
+                            <p class="card-price">€30.24</p>
+                            <p class="card-shipping">+€34.50 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Weezer to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
 
-   <artical class="record-card">
-    <img src="images/Phoebe_Bridgers_Punisher_(2020).png" alt="Lost Weekend album cover" width="200" height="200" class="card-cover">
-      <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Lost Weekend</h3>
-       <p class="card-artist">Phoebe Bridgers</p>
-       <p class="card-price">€53.78</p>
-       <p class="card-shipping">+€8.25 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Lost Weekend to cart"><img src="images/cart.svg"></button>
-      </div>
-    </artical>
-
-    
-    <artical class="record-card">
-     <img src="images/Weezer_Album.jpg" alt="Weezer album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Weezer</h3>
-       <p class="card-artist">Weezer</p>
-       <p class="card-price">€30.24</p>
-       <p class="card-shipping">+€34.50 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Weezer to cart"><img src="images/cart.svg"></button>
-      </div>
-    </artical>
+                    <article class="record-card">
+                        <img src="images/Paramore_-_Brand_New_Eyes.png" alt="Brand New Eyes album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Brand New Eyes</h3>
+                            <p class="card-artist">Paramore</p>
+                            <p class="card-price">€120.30</p>
+                            <p class="card-shipping">+€14.17 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Brand New Eyes to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
 
-  
-   <artical class="record-card">
-     <img src="C:\Users\Iqbal\Downloads\PROJECT 3\Pages\17.png" alt="Brand New Eyes album cover" width="200"  height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Brand New Eyes</h3>
-       <p class="card-artist">Paramore</p>
-       <p class="card-price">€120.30</p>
-       <p class="card-shipping">+€14.17 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Brand New Eyes to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
+                    <article class="record-card">
+                        <img src="images/Travis_Scott_-_Rodeo.png" alt="Rodeo album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Rodeo</h3>
+                            <p class="card-artist">Travis Scott</p>
+                            <p class="card-price">€53.78</p>
+                            <p class="card-shipping">+€8.33 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Rodeo to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
 
-   <artical class="record-card">
-     <img src="images/travis_scott_rodeo.jpg" alt="Rodeo album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Rodeo</h3>
-       <p class="card-artist">Travis Scott</p>
-       <p class="card-price">€53.78</p>
-       <p class="card-shipping">+€8.33 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Rodeo to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
+                    <article class="record-card">
+                        <img src="images/Ridetl.png" alt="Ride the Lightning album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Ride the Lightning</h3>
+                            <p class="card-artist">Metallica</p>
+                            <p class="card-price">€30.24</p>
+                            <p class="card-shipping">+€54.60 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Ride the Lightning to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
-    <artical class="record-card">
-     <img src="C:\Users\Iqbal\Desktop\download.jpg"  alt="Ride The Lightning album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Ride The Lighting</h3>
-       <p class="card-artist">Metallica</p>
-       <p class="card-price">€30.24</p>
-       <p class="card-shipping">+€54.60 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Ride The Lighting to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
 
-   <artical class="record-card">
-     <img src="C:\Users\Iqbal\Desktop\download (1).jpg" alt="No More Tears album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">No More Tears</h3>
-       <p class="card-artist">Ozzy Osboume</p>
-       <p class="card-price">€120.30</p>
-       <p class="card-shipping">+€14.17 Shipping</p>
-       <button type="button" class="cart-button" alt="Add No More Tears to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
+                    <article class="record-card">
+                        <img src="images/Ozzy_Osbourne_-_No_More_Tears.JPG" alt="No More Tears album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">No More Tears</h3>
+                            <p class="card-artist">Ozzy Osbourne</p>
+                            <p class="card-price">€120.30</p>
+                            <p class="card-shipping">+€14.17 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add No More Tears to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
-   <artical class="record-card">
-     <img src="C:\Users\Iqbal\Desktop\81z-9PlttNL._AC_UF1000,1000_QL80_.jpg" alt="The best of shade album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">The Best Of Sade</h3>
-       <p class="card-artist">Sade</p>
-       <p class="card-price">€53.78</p>
-       <p class="card-shipping">+€8.25 Shipping</p>
-       <button type="button" class="cart-button" alt="Add The Best Of Sade to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
 
-   
-   <artical class="record-card">
-     <img src="C:\Users\Iqbal\Desktop\ab67616d00001e0267186da7c7630513026f30ee.jpg" alt="Pinkerton album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Pinkerton</h3>
-       <p class="card-artist">Weezer</p>
-       <p class="card-price">€30.24</p>
-       <p class="card-shipping">+€64.50 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Pinkerton to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
+                    <article class="record-card">
+                        <img src="images/sade.jpeg" alt="The Best of Sade album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">The Best Of Sade</h3>
+                            <p class="card-artist">Sade</p>
+                            <p class="card-price">€53.78</p>
+                            <p class="card-shipping">+€8.25 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add The Best Of Sade to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
-   
-   <artical class="record-card">
-     <img src="C:\Users\Iqbal\Desktop\Jeff_Buckley_grace.jpg" alt="Grave album cover" width="200" height="200" class="card-cover">
-     <div class="card=info">
-       <span class="card-format">Vinyl,LP Album</span>
-       <h3 class="card-name">Gravce</h3>
-       <p class="card-artist">Jeff Buckley</p>
-       <p class="card-price">€120.30</p>
-       <p class="card-shipping">+€14.17 Shipping</p>
-       <button type="button" class="cart-button" alt="Add Gravce to cart"><img src="cart.svg"></button>
-      </div>
-    </artical>
-  </div>
 
-</main>
-</div>
+                    <article class="record-card">
+                        <img src="images/pink_weezer.jpg" alt="Pinkerton album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Pinkerton</h3>
+                            <p class="card-artist">Weezer</p>
+                            <p class="card-price">€30.24</p>
+                            <p class="card-shipping">+€64.50 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Pinkerton to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
 
- <!-- Footer -->
+
+                    <article class="record-card">
+                        <img src="images/Jeff_Buckley_grace.jpg" alt="Grace album cover" class="card-cover">
+                        <div class="card-info">
+                            <span class="card-format">Vinyl, LP Album</span>
+                            <h3 class="card-name">Grace</h3>
+                            <p class="card-artist">Jeff Buckley</p>
+                            <p class="card-price">€120.30</p>
+                            <p class="card-shipping">+€14.17 Shipping</p>
+                            <button type="button" class="cart-button" aria-label="Add Grace to cart">
+                                <img src="images/cart.svg" alt="">
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+
+            </main>
+
+        </div>
+
+    </div>
+
+
+<!-- Footer -->
     <section class="app-promo">
 
         <div class="app-content">
@@ -456,12 +444,12 @@
 
                 <h4>Community</h4>
 
-                <a href="#">Community Guidelines</a>
-                <a href="#">Community Advisory</a>
-                <a href="#">Contributor List</a>
-                <a href="#">Add Release</a>
-                <a href="#">Developer API</a>
-                <a href="#">Help Translate</a>
+                <a href="community.html">Community Guidelines</a>
+                <a href="community.html">Community Advisory</a>
+                <a href="community.html">Contributor List</a>
+                <a href="community.html">Add Release</a>
+                <a href="community.html">Developer API</a>
+                <a href="community.html">Help Translate</a>
 
             </div>
 
@@ -513,6 +501,7 @@
                     <a href="#">Privacy Policy</a>.
                 </p>
 
+<!--
 
                 <div class="app-buttons">
 
@@ -525,11 +514,12 @@
                     </a>
 
                 </div>
-
-
+-->
             </div>
 
         </div>
+
+
 
 
         <div class="footer-bottom">
@@ -569,27 +559,6 @@
         </div>
 
     </footer>
-    <script>
-    const cards = document.querySelectorAll('.record-card');
-
-cards.forEach((card) => {
-  card.style.transition = 'transform 0.2s ease, box-shadow 0.2s ease';
-
-  card.addEventListener('mouseenter', () => {
-    card.style.transform = 'scale(1.09)'; // ~3% bigger
-    card.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.12)';
-    card.style.zIndex = '2';
-  });
-
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'scale(1)';
-    card.style.boxShadow = '';
-    card.style.zIndex = '';
-  });
-});
-</script>
-
 
 </body>
-
 </html>

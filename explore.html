@@ -1,0 +1,486 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Discography</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <script src="script.js"></script>
+    <div class="header">
+
+        <div class="header-left">
+
+            <button class="menu-button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href="index.html" class="logo-link">
+                <img src="images/logo.svg" alt="Discogs Logo" width="65">
+        </a>
+        </div>
+
+        <nav class="main-navigation">
+            <a href="explore.html">Explore</a>
+            <a href="shop.html">Shop</a>
+            <a href="sell.html">Sell</a>
+            <a href="community.html">Community</a>
+        </nav>
+
+        <div class="header-right">
+
+            <div class="search-container">
+                <span class="search-icon"></span>
+                <input type="text" placeholder="Search Artist, Albums, Labels...">
+            </div>
+
+            <a href="#" class="profile-icon">
+                <img src="images/profile.svg" alt="Profile">
+            </a>
+
+            <a href="#" class="cart-icon">
+                <img src="images/cart.svg" alt="Shopping Cart">
+            </a>
+
+        </div>
+
+    </div>
+
+<div class="menu" id="menu"></div>
+
+<aside class="side-menu" id="side-menu">
+
+    <div class="menu-header">
+
+        <img src="images/logo.svg" alt="Discogs Logo">
+
+        <button class="close-menu" id="close-menu">&times;</button>
+
+    </div>
+
+    <div class="menu-links">
+
+        <details open>
+            <summary>Explore</summary>
+
+            <div class="submenu">
+                <a href="explore.html">Explore All</a>
+                <a href="explore.html">Advanced Search</a>
+                <a href="explore.html">Most Collected</a>
+                <a href="explore.html">Submit a Release</a>
+                <a href="explore.html">Submission Guidelines</a>
+            </div>
+        </details>
+
+        <details>
+            <summary>Shop</summary>
+
+            <div class="submenu">
+                <a href="shop.html">Shop my ways</a>
+                <a href="shop.html">Vinyl</a>
+                <a href="shop.html">CD</a>
+                <a href="shop.html">Cassette</a>
+                <a href="shop.html">All Formats</a>
+            </div>
+        </details>
+
+        <details>
+            <summary>Sell Music</summary>
+
+            <div class="submenu">
+                <a href="sell.html">List Item For Sale</a>
+                <a href="sell.html">Start selling</a>
+                <a href="sell.html">How to grade</a>
+                <a href="sell.html">How to Price</a>
+                <a href="sell.html">How to Price</a>
+                <a href="sell.html">How to Pack & Ship</a>
+                <a href="sell.html">Most Seller Resources</a>
+                <a href="sell.html">Seller News & Updates</a>
+
+
+
+
+
+            </div>
+        </details>
+
+        <details>
+            <summary>Community</summary>
+
+            <div class="submenu">
+                <a href="community.html">Forum</a>
+                <a href="community.html">Groups</a>
+                <a href="community.html">List Explorer</a>
+                <a href="community.html">Discography Contributors</a>
+                <a href="community.html">Monthly leaderboard</a>
+                <a href="community.html">Comunnity Guidlines</a>
+
+
+            </div>
+        </details>
+
+    </div>
+
+</aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1>Find Music On Discogs</h1>
+
+        <!-- Category Buttons -->
+        <div class="categories">
+            <button class="active">All</button>
+            <button>Release</button>
+            <button>Master</button>
+            <button>Artist</button>
+            <button>Label</button>
+        </div>
+
+        <hr>
+
+
+        <div class="content-layout">
+
+            <!-- Filter Sidebar -->
+            <aside class="filter-sidebar">
+
+                <details open>
+                    <summary>Medium</summary>
+
+                    <div class="filter-options">
+                        <label><input type="checkbox"> Vinyl</label>
+                        <label><input type="checkbox"> CD</label>
+                        <label><input type="checkbox"> Cassette</label>
+                        <label><input type="checkbox"> Boxset</label>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Genre</summary>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> Electronic</label>
+                        <label><input type="checkbox"> Rock</label>
+                        <label><input type="checkbox"> Pop</label>
+                        <label><input type="checkbox"> Hip Hop</label>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Style</summary>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> Indie Rock</label>
+                        <label><input type="checkbox"> Alternative</label>
+                        <label><input type="checkbox"> Pop</label>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Decade</summary>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> 1990s</label>
+                        <label><input type="checkbox"> 2000s</label>
+                        <label><input type="checkbox"> 2010s</label>
+                        <label><input type="checkbox"> 2020s</label>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Recording</summary>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> Studio</label>
+                        <label><input type="checkbox"> Live</label>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Edition</summary>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> Original</label>
+                        <label><input type="checkbox"> Reissue</label>
+                        <label><input type="checkbox"> Limited Edition</label>
+                    </div>
+                </details>
+
+                <div class="clear-filters">
+                    <a href="#">Clear Filters</a>
+                    <span>×</span>
+                </div>
+
+            </aside>
+
+
+            <!-- Album Grid -->
+            <section class="album-grid">
+
+                <article class="album-card">
+                    <img src="images/lost-weekend.jpeg" alt="Lost Weekend album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Lost Weekend</h2>
+                    <p>Phoebe Bridgers</p>
+                    <span>2026</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/Björk_-_Homogenic.png" alt="Homogenic album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Homogenic</h2>
+                    <p>Björk</p>
+                    <span>1997</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/Janet_Jackson_-_All_for_You_(album).png" alt="All For You album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>All For You</h2>
+                    <p>Janet Jackson</p>
+                    <span>2001</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/_Baby_One_More_Time_(album).png" alt="Baby One More Time album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>...Baby One More Time</h2>
+                    <p>Britney Spears</p>
+                    <span>1999</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/Clairo_-_Immunity.png" alt="Immunity album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Immunity</h2>
+                    <p>Clairo</p>
+                    <span>2019</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/Elliott_smith_figure_8_cover.jpg" alt="Figure 8 album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Figure 8</h2>
+                    <p>Elliott Smith</p>
+                    <span>2000</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/paramore_self.jpeg" alt="Paramore self-titled album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Paramore</h2>
+                    <p>Paramore</p>
+                    <span>2007</span>
+                </article>
+
+                <article class="album-card">
+                    <img src="images/Luv_Is_Rage_2_cover.jpg" alt="Luv Is Rage 2 album cover">
+                    <p class="album-type">MASTER</p>
+                    <h2>Luv Is Rage 2</h2>
+                    <p>Lil Uzi Vert</p>
+                    <span>2017</span>
+                </article>
+
+            </section>
+
+        </div>
+
+    </main>
+
+<!-- Footer -->
+    <section class="app-promo">
+
+        <div class="app-content">
+
+            <div class="app-text">
+
+                <h2>
+                    Millions of Records. Thousands of
+                    Shops. All In One App.
+                </h2>
+
+                <p>
+                    Take your collection anywhere on the Discogs App.
+                    Download now.
+                </p>
+
+                <div class="app-buttons">
+
+                    <a href="https://apps.apple.com/us/app/discogs/id1036449551" class="store-button">
+                        <i class="fa-brands fa-apple"></i>
+
+                        <span>
+                            <small>Download on the</small>
+                            <strong>App Store</strong>
+                        </span>
+                    </a>
+
+                    <a href="https://play.google.com/store/apps/details?id=com.discogs.app" class="store-button">
+                        <i class="fa-brands fa-google-play"></i>
+
+                        <span>
+                            <small>GET IT ON</small>
+                            <strong>Google Play</strong>
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="app-image">
+                <img src="images/phone-hands.v2.png" alt="Discogs app on a phone">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-column">
+
+                <h4>About</h4>
+
+                <a href="#">Get Started</a>
+                <a href="#">What is Discogs?</a>
+                <a href="#">Discography</a>
+                <a href="#">Marketplace</a>
+                <a href="#">Collection</a>
+                <a href="#">Wantlist</a>
+                <a href="#">Statistics</a>
+                <a href="#">Careers</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Community</h4>
+
+                <a href="community.html">Community Guidelines</a>
+                <a href="community.html">Community Advisory</a>
+                <a href="community.html">Contributor List</a>
+                <a href="community.html">Add Release</a>
+                <a href="community.html">Developer API</a>
+                <a href="community.html">Help Translate</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h4>Help & Resources</h4>
+
+                <a href="#">Help Center</a>
+                <a href="#">Seller Resource Center</a>
+                <a href="#">Submission Guidelines</a>
+                <a href="#">Trust Center</a>
+                <a href="#">Forum</a>
+                <a href="#">System Status</a>
+                <a href="#">Keyboard Shortcuts</a>
+
+            </div>
+
+
+            <div class="footer-column newsletter">
+
+                <div class="social-icons">
+
+                    <a href="#"><i class="fa-brands fa-facebook-square"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+
+                </div>
+
+                <h4>Find music, track trends & stay updated.</h4>
+
+                <form class="newsletter-form">
+
+                    <input type="email" placeholder="Enter email address">
+
+                    <button type="submit">Sign Up</button>
+
+                </form>
+
+                <p class="privacy-text">
+                    By entering my email address, I consent to receive
+                    communications about music, promotions, and Discogs.
+                    Unsubscribe at any time using the "unsubscribe" link
+                    in the emails. Learn more about your rights and how
+                    Discogs handles your personal data by reviewing the
+                    <a href="#">Privacy Policy</a>.
+                </p>
+
+<!--
+
+                <div class="app-buttons">
+
+                    <a href="https://apps.apple.com/us/app/discogs/id1036449551">
+                        <img src="images/apple.v2.svg" alt="App Store">
+                    </a>
+
+                    <a href="https://play.google.com/store/apps/details?id=com.discogs.app">
+                        <img src="images/google-play-badge.svg" alt="Google Play">
+                    </a>
+
+                </div>
+-->
+            </div>
+
+        </div>
+
+
+
+
+        <div class="footer-bottom">
+
+            <div class="legal-links">
+
+                <span>© 2026 Discogs®</span>
+
+                <a href="#">Cookie Settings</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">California Privacy Notice</a>
+
+                <div class="second-row">
+
+                    <a href="#">Accessibility Statement</a>
+                    <a href="#">Impressum</a>
+
+                </div>
+
+            </div>
+
+            <div class="language-selector">
+
+                <i class="fa-solid fa-earth-americas"></i>
+
+                <select>
+                    <option>English</option>
+                    <option>Deutsch</option>
+                    <option>Français</option>
+                    <option>Español</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+
+</html>
